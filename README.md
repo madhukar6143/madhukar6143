@@ -49,11 +49,10 @@ Software engineer and **M.Eng. Computer Science** student at the **University of
 - Designed and optimized **PostgreSQL** schemas, queries, stored procedures, and indexing for high-availability transaction processing.
 - Deployed Spring Boot services on **Azure** via App Services and Azure DevOps CI/CD, with JUnit/Mockito testing in an Agile/Scrum workflow.
 
-### Technical Associate Software — Eron Infoways &nbsp;·&nbsp; *May 2020 – Feb 2024*
-- Architected scalable microservices with **Node.js, Express, and TypeScript** on AWS (EC2, S3, Lambda), decomposing legacy monoliths into containerized Docker services.
-- Built and migrated responsive **React** interfaces using Hooks and Redux Toolkit, integrating REST APIs with Redis caching to cut latency for 1,000+ daily users.
-- Designed secure backend APIs connecting client portals to PostgreSQL and enterprise workflow systems (ServiceNow), using JWT/OAuth 2.0 and role-based access control.
-- Engineered CI/CD pipelines with **GitHub Actions** and automated testing via Jest and React Testing Library, integrating Stripe payment APIs.
+### Software Engineer (Node.js / TypeScript) — Seneca Global &nbsp;·&nbsp; *Feb 2023 – May 2023*
+- Decomposed monolithic legacy components into containerized **Node.js and TypeScript** microservices on AWS (EC2, S3, Lambda), lowering cloud operational spend by 18%.
+- Refactored client-facing applications into modular **React** components with Redux Toolkit and added a Redis caching layer, dropping API response latency by 22% for 1,000+ daily active users.
+- Configured CI/CD workflows with **GitHub Actions** alongside Jest and React Testing Library suites, lifting code coverage to 85% and preventing production regressions.
 
 ---
 
