@@ -1,6 +1,6 @@
 # Hi, I'm Madhukar 👋
 
-Software engineer and **M.Eng. Computer Science** student at the **University of Cincinnati** (graduating Dec 2026), currently building AI-assisted engineering tooling as a **Software Developer Intern at Analysis Express**. I work across the full stack — Java/Spring Boot, React/Node.js, Python — with a growing focus on applied AI and computer vision.
+Software engineer and **M.Eng. Computer Science** student at the **University of Cincinnati** (graduating Dec 2026), most recently a **Software Developer Intern at Analysis Express** building AI-assisted engineering tooling. I work across the full stack — Java/Spring Boot, React/Node.js, Python — with a growing focus on applied AI and computer vision.
 
 🌐 [Portfolio](https://madhukar-eppalapelly.netlify.app/) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/madhukar-eppalapelly/) &nbsp;·&nbsp; 📧 madhukar.eppalapelly@gmail.com
 
@@ -8,9 +8,9 @@ Software engineer and **M.Eng. Computer Science** student at the **University of
 
 ## About Me
 
-- 📍 SanJose, california, USA
+- 📍 San Jose, California, USA
 - 🎓 M.Eng. Computer Science @ University of Cincinnati (Aug 2025 – Dec 2026)
-- 💼 Software Developer Intern @ Analysis Express, Inc.
+- 💼 Previously: Software Developer Intern @ Analysis Express, Inc. · Associate Software Engineer @ Jaguar Software India
 - 🎯 Open to New Grad / SWE / AI Engineer roles
 
 ---
@@ -33,15 +33,17 @@ Software engineer and **M.Eng. Computer Science** student at the **University of
 
 **M.Eng., Computer Science** — University of Cincinnati &nbsp;·&nbsp; *Aug 2025 – Dec 2026*
 
+**B.Tech., Computer Science and Engineering** — VNR Vignana Jyothi Institute of Engineering and Technology, Hyderabad &nbsp;·&nbsp; *Aug 2019 – May 2023*
+
 ---
 
 ## 💼 Experience
 
-### Software Developer Intern — Analysis Express, Inc. &nbsp;·&nbsp; *May 2026 – Present*
-- Developing AI-assisted engineering drawing analysis features on the **IrisX** platform, including a dynamic Excel export engine with template-driven generation for FAI/PDM reports.
+### Software Developer Intern — Analysis Express, Inc. &nbsp;·&nbsp; *May 2026 – Aug 2026*
+- Developed AI-assisted engineering drawing analysis features on the **IrisX** platform, including a dynamic Excel export engine with template-driven generation for FAI/PDM reports.
 - Implemented **GD&T validation** against rule catalogs to automate compliance checks previously done manually.
 - Built a **revision comparison pipeline** using anchor-transform matching to detect geometric changes across drawing versions; investigated YOLO/OCR approaches for drawing extraction.
-- Contributed to UI redesign and ongoing model-training workflows for production deployment.
+- Contributed to UI redesign and model-training workflows for production deployment.
 
 ### Associate Software Engineer — Jaguar Software India &nbsp;·&nbsp; *Feb 2024 – Jul 2025*
 - Developed and maintained **Java microservices with Spring Boot** — modular service layers and RESTful APIs for account services, fund transfers, and transaction history across banking modules.
