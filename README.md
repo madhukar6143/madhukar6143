@@ -73,5 +73,6 @@ A **dual-VAE system in PyTorch** that restores aged photographs by removing scra
 ---
 
 ## 📊 GitHub Stats
+![Profile views](https://komarev.com/ghpvc/?username=madhukar6143&color=blue)
 
 ![Madhukar's GitHub stats](https://github-readme-stats.vercel.app/api?username=madhukar6143&show_icons=true&theme=default)
