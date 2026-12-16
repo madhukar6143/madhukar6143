@@ -2,7 +2,7 @@
 
 Software engineer with **5+ years of experience** building distributed backend microservices, high-throughput data & event pipelines, and applied AI / agentic systems across **Java/Spring Boot**, **Python/FastAPI/Flask**, and **TypeScript/React/Node.js**. Finishing an **M.Eng. in Computer Science** at the **University of Cincinnati** (Dec 2026) and building reliable production systems across cloud infrastructure, computer vision, and LLM orchestration.
 
-🌐 [Portfolio](https://madhukar-eppalapelly.netlify.app/) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/madhukar-eppalapelly/) &nbsp;·&nbsp; 📧 madhukar.eppalapelly@gmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/madhukar-eppalapelly/) &nbsp;·&nbsp; 📧 madhukar.eppalapelly@gmail.com
 
 ---
 
@@ -32,8 +32,6 @@ Software engineer with **5+ years of experience** building distributed backend m
 ## 🎓 Education
 
 **M.Eng., Computer Science** — University of Cincinnati &nbsp;·&nbsp; *Aug 2025 – Dec 2026*
-
-**B.Tech., Computer Science and Engineering** — VNR Vignana Jyothi Institute of Engineering and Technology, Hyderabad &nbsp;·&nbsp; *Aug 2019 – May 2023*
 
 ---
 
