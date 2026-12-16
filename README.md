@@ -77,7 +77,4 @@ Aggregates postings across **440+** company job boards (Greenhouse, Lever, Ashby
 
 ---
 
-## 📊 GitHub Stats
-![Profile views](https://komarev.com/ghpvc/?username=madhukar6143&color=blue)
 
-![Madhukar's GitHub stats](https://github-readme-stats.vercel.app/api?username=madhukar6143&show_icons=true&theme=default)
